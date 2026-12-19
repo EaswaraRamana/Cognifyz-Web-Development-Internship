@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f5">
+  <meta name="description" content="Explore Munnar, Kerala: rolling tea gardens, mist-covered hills, and a peaceful escape in the Western Ghats.">
+  <title>Find Your Next Escape | Explore Munnar</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Bulma provides the responsive card and layout utilities. -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#destination">Skip to destination</a>
+
+  <main>
+    <section class="section destination-section" aria-labelledby="page-title">
+      <div class="container page-container">
+        <header class="page-heading has-text-centered">
+          <p class="eyebrow">Discover India</p>
+          <h1 class="title page-title" id="page-title">Find your next escape</h1>
+          <p class="page-subtitle">Explore extraordinary destinations.</p>
+        </header>
+
+        <!-- Bulma's card groups the destination photo and travel details. -->
+        <article class="card destination-card" id="destination" aria-labelledby="destination-name">
+          <div class="card-image">
+            <figure class="image destination-image">
+              <img
+                src="assets/munnar-tea-plantations.jpg"
+                alt="Bright green tea gardens ripple over the misty hills of Munnar, Kerala"
+                fetchpriority="high"
+              >
+              <div class="photo-actions" aria-label="Destination actions">
+                <button class="photo-action" id="share-button" type="button" aria-label="Share Munnar">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M12 15V3m0 0L7.5 7.5M12 3l4.5 4.5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </button>
+                <button class="photo-action" id="save-button" type="button" aria-label="Save Munnar" aria-pressed="false">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M6 4.75A1.75 1.75 0 0 1 7.75 3h8.5A1.75 1.75 0 0 1 18 4.75V21l-6-4-6 4V4.75Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </button>
+              </div>
+              <figcaption class="image-caption">
+                <span class="caption-dot" aria-hidden="true"></span>
+                Munnar, Kerala
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="card-content destination-content">
+            <p class="eyebrow category-label">Nature <span aria-hidden="true">·</span> Travel</p>
+            <h2 class="title destination-title" id="destination-name">Explore Munnar</h2>
+            <p class="destination-location">
+              <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+                <path d="M10 18s6-5.5 6-10a6 6 0 1 0-12 0c0 4.5 6 10 6 10Z" fill="none" stroke="currentColor" stroke-width="1.8"></path>
+                <circle cx="10" cy="8" r="2" fill="none" stroke="currentColor" stroke-width="1.8"></circle>
+              </svg>
+              Kerala, India
+            </p>
+            <p class="destination-description">
+              Discover breathtaking tea plantations, mist-covered mountains and peaceful landscapes in the heart of Kerala.
+            </p>
+
+            <div class="destination-action">
+              <button
+                class="button explore-button"
+                id="explore-button"
+                type="button"
+                aria-expanded="false"
+                aria-controls="destination-details"
+              >
+                <span class="button-label">Explore more</span>
+                <svg class="button-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+                  <path d="M4.5 7.5 10 13l5.5-5.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </button>
+              <p class="action-hint">A little more to discover</p>
+            </div>
+
+            <!-- The button reveals these trip-planning details without leaving the page. -->
+            <div class="destination-details" id="destination-details" hidden>
+              <div class="columns is-variable is-4">
+                <div class="column">
+                  <p class="detail-label">Best time to visit</p>
+                  <p class="detail-value">October to March</p>
+                  <p class="detail-note">Cool days, clear skies, and ideal walking weather.</p>
+                </div>
+                <div class="column">
+                  <p class="detail-label">Make time for</p>
+                  <p class="detail-value">Tea trails &amp; hill views</p>
+                  <p class="detail-note">Explore a tea estate, then watch the mist lift at sunrise.</p>
+                </div>
+                <div class="column">
+                  <p class="detail-label">The feeling</p>
+                  <p class="detail-value">Quietly unforgettable</p>
+                  <p class="detail-note">A restorative mountain break in India's southern hills.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <footer class="page-footer">
+          <span>Photo: Vivek Kumar</span>
+          <span class="footer-divider" aria-hidden="true">·</span>
+          <a href="https://commons.wikimedia.org/wiki/File:Amidst_the_Tea_Gardens_(Unsplash).jpg" target="_blank" rel="noopener noreferrer">
+            Wikimedia Commons, CC0
+          </a>
+        </footer>
+        <p class="visually-hidden" id="action-status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

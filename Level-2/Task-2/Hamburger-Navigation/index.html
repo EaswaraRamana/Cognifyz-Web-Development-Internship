@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F5F4ED">
+  <meta name="description" content="TerraTrail is a nature-first guide to memorable trails and responsible escapes in South India.">
+  <title>TerraTrail — Every trail tells a story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="TerraTrail home">
+        <img src="assets/icons/terratrail-mark.svg" alt="" width="42" height="42">
+        <span>Terra<span class="brand-light">Trail</span></span>
+      </a>
+
+      <nav class="desktop-navigation" aria-label="Main navigation">
+        <a class="navigation-link is-active" href="#home" aria-current="page">Home</a>
+        <a class="navigation-link" href="#destinations">Destinations</a>
+        <a class="navigation-link" href="#about">About</a>
+        <a class="navigation-link" href="#contact">Contact</a>
+      </nav>
+
+      <a class="header-cta" href="#destinations">
+        Explore now
+        <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4.5 10h10m-4-4 4 4-4 4"/></svg>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <nav class="mobile-navigation" id="mobile-navigation" aria-label="Mobile navigation" hidden>
+      <a class="mobile-navigation-link is-active" href="#home" aria-current="page">Home</a>
+      <a class="mobile-navigation-link" href="#destinations">Destinations</a>
+      <a class="mobile-navigation-link" href="#about">About</a>
+      <a class="mobile-navigation-link" href="#contact">Contact</a>
+      <a class="mobile-navigation-cta" href="#destinations">Explore now <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-section" id="home" aria-labelledby="hero-title">
+      <img class="hero-image" src="assets/images/hero-western-ghats.jpg" alt="Misty forest-covered hills in the Western Ghats" fetchpriority="high">
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-content content-width">
+        <p class="eyebrow hero-eyebrow"><span></span> Go beyond the ordinary</p>
+        <h1 id="hero-title">Every trail<br>tells a story<span>.</span></h1>
+        <p class="hero-copy">Find your way to quiet hill towns, wild green places, and the kind of moments that stay with you.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#destinations">Explore destinations <span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="#about"><span class="play-icon" aria-hidden="true">↓</span> Learn more</a>
+        </div>
+      </div>
+      <div class="hero-caption"><span>Western Ghats</span><span>10°05' N · 77°04' E</span></div>
+      <a class="hero-scroll" href="#destinations" aria-label="Scroll to featured destinations"><span></span></a>
+    </section>
+
+    <section class="destinations-section section-pad" id="destinations" aria-labelledby="destinations-title">
+      <div class="content-width">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-rule"></span> A few good places</p>
+            <h2 id="destinations-title">Find your kind<br class="mobile-break"> of elsewhere.</h2>
+          </div>
+          <p class="section-intro">From tea-scented mornings to forest paths, these are places worth taking the long way for.</p>
+        </div>
+
+        <div class="destination-grid">
+          <article class="destination-card">
+            <div class="destination-photo">
+              <img src="assets/images/munnar.jpg" alt="Terraced tea plantations across the hills of Munnar" loading="lazy" decoding="async">
+              <span class="photo-number">01 / 03</span>
+            </div>
+            <div class="destination-info">
+              <p class="destination-region">Kerala <span>·</span> Western Ghats</p>
+              <h3>Munnar</h3>
+              <p>Winding tea gardens, cool mountain air, and the hills that disappear into the clouds.</p>
+              <div class="card-bottom">
+                <a class="photo-credit" href="https://commons.wikimedia.org/wiki/File:Munnar_-_Lockhart_tea_plantation.jpg" target="_blank" rel="noopener noreferrer">Photo: Ingo Mehling <span aria-hidden="true">↗</span></a>
+                <button class="text-button destination-open" type="button" data-place="munnar" aria-haspopup="dialog">Explore <span aria-hidden="true">↗</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="destination-card destination-card-raised">
+            <div class="destination-photo">
+              <img src="assets/images/coorg.jpg" alt="Misty green forest and rolling hills in Coorg" loading="lazy" decoding="async">
+              <span class="photo-number">02 / 03</span>
+            </div>
+            <div class="destination-info">
+              <p class="destination-region">Karnataka <span>·</span> Kodagu</p>
+              <h3>Coorg</h3>
+              <p>Slow mornings in coffee country, with forest trails and waterfalls close by.</p>
+              <div class="card-bottom">
+                <a class="photo-credit" href="https://www.pexels.com/photo/misty-forest-view-in-madikeri-coorg-hills-33046721/" target="_blank" rel="noopener noreferrer">Photo: Renjith Ponnappan <span aria-hidden="true">↗</span></a>
+                <button class="text-button destination-open" type="button" data-place="coorg" aria-haspopup="dialog">Explore <span aria-hidden="true">↗</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="destination-card">
+            <div class="destination-photo">
+              <img src="assets/images/kodaikanal.jpg" alt="Layered green hills and clouds surrounding Kodaikanal" loading="lazy" decoding="async">
+              <span class="photo-number">03 / 03</span>
+            </div>
+            <div class="destination-info">
+              <p class="destination-region">Tamil Nadu <span>·</span> Palani Hills</p>
+              <h3>Kodaikanal</h3>
+              <p>Pine-scented paths, still waters, and wide-open views over the plains.</p>
+              <div class="card-bottom">
+                <a class="photo-credit" href="https://commons.wikimedia.org/wiki/File:Hills_of_Kodaikanal,_India.jpg" target="_blank" rel="noopener noreferrer">Photo: Bikash Das <span aria-hidden="true">↗</span></a>
+                <button class="text-button destination-open" type="button" data-place="kodaikanal" aria-haspopup="dialog">Explore <span aria-hidden="true">↗</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="destination-note">Thoughtful escapes, rooted in the places that make them special.</p>
+      </div>
+    </section>
+
+    <section class="about-section section-pad" id="about" aria-labelledby="about-title">
+      <div class="content-width about-layout">
+        <div class="about-copy">
+          <p class="eyebrow"><span class="eyebrow-rule"></span> A little about us</p>
+          <h2 id="about-title">Travel that leaves<br>more than footprints.</h2>
+          <p>TerraTrail is a fictional travel discovery platform for curious people and the places they love. We believe the best journeys bring you closer to nature, local stories, and a lighter way to explore.</p>
+          <a class="underlined-link" href="#contact">Let’s make room for wonder <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="values-list">
+          <article class="value-item">
+            <span class="value-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><path d="M6 24 16 7l10 17H6Z"/><path d="m12 24 4-7 4 7m-12 0h20"/></svg>
+            </span>
+            <div><h3>Discover hidden places</h3><p>Go beyond the familiar and find the quiet corners worth remembering.</p></div>
+            <span class="value-index">01</span>
+          </article>
+          <article class="value-item">
+            <span class="value-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><path d="M25 7C14 7 7 11 7 19a7 7 0 0 0 7 7c8 0 12-8 11-19Z"/><path d="M8 25c3-5 7-8 13-11"/></svg>
+            </span>
+            <div><h3>Connect with nature</h3><p>Trade the rush for fresh air, open skies, and time to notice.</p></div>
+            <span class="value-index">02</span>
+          </article>
+          <article class="value-item">
+            <span class="value-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><path d="M16 27s-10-6-10-13a5 5 0 0 1 10-2 5 5 0 0 1 10 2c0 7-10 13-10 13Z"/><path d="M11 17h3l2-4 3 7 2-3h2"/></svg>
+            </span>
+            <div><h3>Travel responsibly</h3><p>Choose with care, respect local life, and leave places as you found them.</p></div>
+            <span class="value-index">03</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-pad" id="contact" aria-labelledby="contact-title">
+      <div class="content-width contact-layout">
+        <div class="contact-copy">
+          <p class="eyebrow"><span class="eyebrow-rule"></span> Start a conversation</p>
+          <h2 id="contact-title">Where will your<br>story take you?</h2>
+          <p>Have a place in mind or a question about the trail? Drop us a note.</p>
+          <div class="contact-detail"><span class="contact-dot" aria-hidden="true"></span><span>Made for curious travellers, everywhere.</span></div>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <div class="form-row">
+            <label for="full-name">Full name</label>
+            <input id="full-name" name="name" type="text" autocomplete="name" placeholder="Your name" required minlength="2">
+          </div>
+          <div class="form-row">
+            <label for="email-address">Email address</label>
+            <input id="email-address" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          </div>
+          <div class="form-row">
+            <label for="message">Your message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us what’s on your mind..." required minlength="10"></textarea>
+          </div>
+          <button class="button button-dark form-submit" type="submit">Send message <span aria-hidden="true">↗</span></button>
+          <p class="form-demo-note">Demo form only — your message is not sent or stored.</p>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="content-width footer-main">
+      <div class="footer-brand-block">
+        <a class="brand footer-brand" href="#home" aria-label="TerraTrail home">
+          <img src="assets/icons/terratrail-mark.svg" alt="" width="42" height="42">
+          <span>Terra<span class="brand-light">Trail</span></span>
+        </a>
+        <p>Every trail tells a story.<br>Find a little more wonder outside.</p>
+      </div>
+      <div class="footer-links">
+        <p class="footer-label">Explore</p>
+        <a href="#home">Home</a><a href="#destinations">Destinations</a><a href="#about">About</a><a href="#contact">Contact</a>
+      </div>
+      <p class="footer-project-note">A fictional travel discovery project<br>created for Cognifyz Web Development Internship · Level 2.</p>
+    </div>
+    <div class="content-width footer-bottom">
+      <span>© <span id="copyright-year"></span> TerraTrail. Made for the love of the outdoors.</span>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <dialog class="destination-dialog" id="destination-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-image-wrap"><img id="dialog-image" src="" alt=""><button class="dialog-close" type="button" aria-label="Close destination details"><span aria-hidden="true">×</span></button></div>
+    <div class="dialog-content">
+      <p class="destination-region" id="dialog-region"></p>
+      <h2 id="dialog-title"></h2>
+      <p class="dialog-description" id="dialog-description"></p>
+      <div class="dialog-tip"><span>Take your time</span><p id="dialog-tip"></p></div>
+      <a class="dialog-source" id="dialog-source" href="" target="_blank" rel="noopener noreferrer">View image attribution ↗</a>
+    </div>
+  </dialog>
+</body>
+</html>

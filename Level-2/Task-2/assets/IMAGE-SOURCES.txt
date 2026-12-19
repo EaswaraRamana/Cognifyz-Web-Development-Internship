@@ -1,0 +1,44 @@
+All photos are stored locally in this assets folder. Photo author and license links
+are also shown on each destination card and in its Explore modal.
+
+1. Munnar — munnar-lockhart.jpg
+   Source: https://commons.wikimedia.org/wiki/File:Munnar_-_Lockhart_tea_plantation.jpg
+   Photographer: Ingo Mehling
+   License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+   License URL: https://creativecommons.org/licenses/by-sa/4.0/
+   Local file: 1920px Wikimedia Commons thumbnail.
+
+2. Ooty — ooty-club-hill.jpg
+   Source: https://commons.wikimedia.org/wiki/File:East_Club_Hill_Ooty_Aug25_A7CR_07243.jpg
+   Photographer: Timothy A. Gonsalves
+   License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+   License URL: https://creativecommons.org/licenses/by-sa/4.0/
+   Local file: 1920px Wikimedia Commons thumbnail.
+
+3. Kodaikanal — kodaikanal-hills.jpg
+   Source: https://commons.wikimedia.org/wiki/File:Hills_of_Kodaikanal,_India.jpg
+   Photographer: Bikash Das
+   License: Creative Commons Attribution 2.0 Generic (CC BY 2.0)
+   License URL: https://creativecommons.org/licenses/by/2.0/
+   Local file: 1920px Wikimedia Commons thumbnail.
+
+4. Coorg — coorg-hills.jpg
+   Source: https://www.pexels.com/photo/misty-forest-view-in-madikeri-coorg-hills-33046721/
+   Photographer: Renjith Ponnappan
+   License: Pexels License (free use; attribution appreciated, not required)
+   License URL: https://www.pexels.com/license/
+   Local file: original Pexels download.
+
+5. Wayanad — wayanad-road.jpg
+   Source: https://www.pexels.com/photo/road-on-hill-16573093/
+   Photographer: Jansher Chakkittammal
+   License: Pexels License (free use; attribution appreciated, not required)
+   License URL: https://www.pexels.com/license/
+   Local file: original Pexels download.
+
+6. Yercaud — yercaud-hills.jpg
+   Source: https://www.pexels.com/photo/serene-forest-stream-in-yercaud-tamil-nadu-41455210/
+   Photographer: Rubanchakkaravarthy Raman
+   License: Pexels License (free use; attribution appreciated, not required)
+   License URL: https://www.pexels.com/license/
+   Local file: original Pexels download.

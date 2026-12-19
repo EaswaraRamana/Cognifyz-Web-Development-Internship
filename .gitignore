@@ -1,0 +1,51 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor state and temporary files
+.vscode/
+.idea/
+.history/
+*.code-workspace
+*.swp
+*.swo
+*.tmp
+*.bak
+*~
+
+# Dependencies and generated output
+node_modules/
+vendor/
+dist/
+build/
+coverage/
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.*
+secrets.*
+**/*[Cc]redential*
+**/*[Ss]ecret*
+**/*[Oo][Ff][Ff][Ee][Rr]*[Ll][Ee][Tt][Tt][Ee][Rr]*
+**/*[Rr]esume*
+**/*[Cc]urriculum*[Vv]itae*
+**/*[Pp]assport*
+**/*[Tt]ranscript*
